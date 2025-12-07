@@ -1,6 +1,70 @@
-# editors
+# Editors/OS
 *.swp
 *~
+*.tmp
+.DS_Store
+.idea/
+.vscode/
+*.code-workspace
+.ccls-cache/
+.clangd/
 
-# build
-/build*/
+# Python/virtualenv
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.envrc
+
+# Build output
+build*/
+build.*/
+build-*/
+build_*/
+build/
+sysbuild/
+zephyr/
+twister-out/
+modules/
+ninja.build
+.ninja_deps
+.ninja_log
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+
+# Object/binary artifacts
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.bin
+*.hex
+*.dfu
+*.elf
+*.map
+*.lst
+
+# Coverage/profiling
+*.gcda
+*.gcno
+*.gcov
+*.lcov
+*.zcov
+*.profraw
+*.profdata
+*.su
+
+# Tooling
+compile_commands.json
+.ccache/
