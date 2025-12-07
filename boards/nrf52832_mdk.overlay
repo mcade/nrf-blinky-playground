@@ -11,10 +11,18 @@
 	haptic0: haptic0@5a {
 		compatible = "ti,drv2605";
 		reg = <0x5a>;
+		status = "disabled";
 		actuator-mode = "LRA"; /* LRA motor */
 		/* App controls EN pins directly; keep default low. */
 		en-gpios = <&gpio0 15 GPIO_ACTIVE_HIGH>;
 	};
+};
+
+&uart0 {
+	status = "okay";
+	pinctrl-0 = <&uart0_custom>;
+	pinctrl-1 = <&uart0_custom_sleep>;
+	pinctrl-names = "default", "sleep";
 };
 
 &gpio0 {
